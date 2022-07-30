@@ -1,8 +1,14 @@
 Bem vindo a wiki do nosso servidor.
+----
+opa
+opa
+opa
+----
+
 Aqui você vai achar nossos sistemas dentro do servidor e aprender como usar de forma facil.
 
 ***
 
 .*Como Jogar*
 
-Teste
+What does Slimefun do?
