@@ -3,7 +3,10 @@ Aqui você vai achar nossos sistemas dentro do servidor e aprender como usar de 
 
 ***
 
-Grupos da comunidade:
+____
+This is my quote block. Quote something nice here, otherwise there is no point in quoting.
+____
+.Grupos da comunidade:
 
 Whatsapp: 
 
