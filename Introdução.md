@@ -6,7 +6,7 @@ Aqui você vai achar nossos sistemas dentro do servidor e aprender como usar de 
 
 Whatsapp: 
 
-[Discord:](sites.google.com/view.thecraftmc)
+Discord: <https://sites.google.com/view.thecraftmc>
 
 
 Bem vindo ao nosso wiki sobre o servidor🎉
