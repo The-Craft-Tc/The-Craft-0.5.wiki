@@ -1,16 +1,12 @@
 Bem vindo a wiki do nosso servidor.
 Aqui você vai achar nossos sistemas dentro do servidor e aprender como usar de forma facil.
 
-***
 
-____
-This is my quote block. Quote something nice here, otherwise there is no point in quoting.
-____
-.Grupos da comunidade:
+# Grupos da comunidade:
 
 Whatsapp: 
 
-Discord: 
+[Discord:](sites.google.com/view.thecraftmc)
 
 
 Bem vindo ao nosso wiki sobre o servidor🎉
