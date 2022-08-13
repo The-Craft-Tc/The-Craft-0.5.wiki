@@ -1,0 +1,1 @@
+Slime fun é responsável pela maioria dos recursos que progressão e por deixar a gameplay mais interessante adicionando diversos objetivos,máquinas,lugares e mais um monte de coisa que você vai ter que progredir pra conseguir.Recomendamos que leia o começando antes de tudo
