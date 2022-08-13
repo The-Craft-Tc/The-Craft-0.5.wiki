@@ -14,3 +14,5 @@ O servidor thecraft atualmente tem em media mais de 3000 itens novos adicionados
 + Redes De Armazenamento
 + Spawners eletricos
 + E MUITO...MUITO MAIS
+
+Além de sistemas básicos como proteção de terreno,homes,economia algumas coisas a mais,que serão faladas aqui.
