@@ -4,8 +4,6 @@ Aqui você vai achar nossos sistemas dentro do servidor e aprender como usar de 
 
 # Grupos da comunidade:
 
-![Corno](https://images.app.goo.gl/FsqkSJY5binKpxir8)
-
 Whatsapp: 
 
 [Discord](https://discord.gg/ntejCeZff2)
