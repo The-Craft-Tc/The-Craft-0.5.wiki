@@ -1,6 +1,9 @@
-O servidor thecraft atualmente tem em media mais de 3000 itens novos adicionados dentro do servidor,mais de 100 dinamicas novas,todas focadas em slime fun(um complemento super extenso),pra facilitar o entendimento dos sistemas dentro do servidor,criamos uma wiki com tudo que tem atualmente no servidor.
+O servidor TheCraft atualmente tem em media mais de 3000 itens novos adicionados dentro do servidor,mais de 100 dinamicas novas,todas focadas em slime fun(um complemento super extenso),pra facilitar o entendimento dos sistemas dentro do servidor,criamos uma wiki com tudo que tem atualmente no servidor.
 
-* Alguns complementos:
+
+
+* Alguns complementos
+#+BEGIN_QUOTE
 + Mochilas
 + Reatores Nucleares
 + Um Altar Mágico, Runas e Varinhas
@@ -14,5 +17,6 @@ O servidor thecraft atualmente tem em media mais de 3000 itens novos adicionados
 + Redes De Armazenamento
 + Spawners eletricos
 + E MUITO...MUITO MAIS
+#+END_QUOTE
 
 Além de sistemas básicos como proteção de terreno,homes,economia algumas coisas a mais,que serão faladas aqui.
