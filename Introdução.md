@@ -22,8 +22,6 @@ Temos +10 plugins que modificam a experiência e adiciona muitos objetivos pra v
 
 E nosso objetivo é sempre melhorar +.
 Por isso abrimos um jeito de contribuírem com o servidor já que a maioria dos recursos são pago:(.
-Caso queira saber como ajudar chame nosso suporte no 
-
-[Teste](https://sites.google.com/view/thecraftmc)
+Caso queira saber como ajudar chame nosso suporte no [Whatsapp](https://wa.me/+5593991811809)
 
 Bom mais que tal ver agora oque interessa?.
